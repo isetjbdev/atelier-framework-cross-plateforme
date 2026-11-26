@@ -1,5 +1,7 @@
 # Chapitre 3 : Gestion des données et de l'état
 
+> *Dernière mise à jour : novembre 2026.*
+
 Une application mobile est avant tout une machine à manipuler des données : celles saisies par l'utilisateur, celles reçues d'un serveur, celles conservées entre deux sessions. La qualité de l'architecture de données détermine la fiabilité, la fluidité et la maintenabilité de l'ensemble.
 
 ## 1. Comprendre la notion d'état
@@ -149,3 +151,7 @@ Quand deux appareils (ou un appareil et le serveur) modifient la même donnée, 
 - Implémenter une petite application de notes avec persistance locale et mode hors ligne.
 - Comparer les stratégies de cache sur une liste distante : mesurer le ressenti utilisateur.
 - Étudier les concepts d'*offline-first* et de *local-first* dans la littérature d'architecture mobile.
+
+## 8. Dans React Native
+
+Les hooks, l'état global (Context, Zustand, Redux Toolkit), TanStack Query, la persistance locale et le mode hors ligne sont mis en pratique dans la **partie 2, étape 4** (`partie2-04-etat-et-donnees.md`).

@@ -1,5 +1,7 @@
 # Chapitre 2 : Interface utilisateur et expérience
 
+> *Dernière mise à jour : novembre 2026.*
+
 Sur mobile, l'interface n'est pas un habillage : c'est le produit lui-même. L'écran est petit, l'attention fragmentée, l'interaction tactile et le contexte d'usage variable (dans les transports, à une main, en plein soleil). Ce chapitre présente les principes qui permettent de concevoir des interfaces efficaces, adaptables et inclusives.
 
 ## 1. Les guidelines de conception des plateformes
@@ -145,3 +147,7 @@ L'accessibilité n'est pas optionnelle : elle concerne les personnes en situatio
 - Parcourir les catalogues officiels : *Material Design 3* et *HIG*.
 - Réaliser un audit d'accessibilité d'une application existante avec VoiceOver ou TalkBack.
 - Concevoir une maquette d'écran de liste avec ses états vide, chargement et erreur, en français et en arabe (RTL).
+
+## 9. Dans React Native
+
+La mise en page, les zones sûres, les thèmes clair et sombre, l'internationalisation et le RTL sont mis en pratique dans la **partie 2, étape 2** (`partie2-02-style-et-mise-en-page.md`). Les patterns de navigation et les liens profonds correspondent à l'**étape 3** (`partie2-03-navigation.md`), et les animations à l'**étape 6** (`partie2-06-animations-et-interactions.md`).

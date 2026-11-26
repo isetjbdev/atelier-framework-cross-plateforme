@@ -1,5 +1,7 @@
 # Chapitre 1 : Écosystème et approches du développement mobile
 
+> *Dernière mise à jour : novembre 2026.*
+
 ## 1. Le paysage mobile
 
 Le marché mobile est dominé par deux systèmes d'exploitation : **Android** (Google), majoritaire en volume dans le monde et particulièrement en Afrique, en Asie et en Europe du Sud, et **iOS** (Apple), plus présent sur les segments à fort pouvoir d'achat, notamment en Amérique du Nord. Toute stratégie mobile sérieuse doit tenir compte des deux, ce qui pose immédiatement la question : comment éviter de développer et maintenir deux applications distinctes ?
@@ -127,3 +129,7 @@ Optimiser le démarrage à froid (différer les initialisations non critiques, r
 - Comparer sur un même cas simple (écran de liste + détail) une implémentation native et une implémentation React Native.
 - Lire les guides officiels sur le cycle de vie : *Activity lifecycle* (Android) et *App lifecycle* (iOS).
 - Explorer les statistiques de parts de marché de votre public cible avant de décider des plateformes prioritaires.
+
+## 9. Dans React Native
+
+L'architecture de React Native (Hermes, JSI, nouvelle architecture) et le choix entre Expo et React Native CLI sont détaillés dans la **partie 2, étape 1** (`partie2-01-fondamentaux-react-native.md`). Les prérequis JavaScript, TypeScript et React sont regroupés dans l'**étape 0** (`partie2-00-prerequis-js-ts-react.md`).

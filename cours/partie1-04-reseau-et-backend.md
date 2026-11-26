@@ -1,5 +1,7 @@
 # Chapitre 4 : Réseau et backend
 
+> *Dernière mise à jour : novembre 2026.*
+
 Presque toutes les applications mobiles dialoguent avec un serveur : authentification, données métier, notifications, paiements. Or le réseau mobile est lent, intermittent et hostile. Ce chapitre présente les mécanismes de communication, d'authentification et de temps réel, ainsi que les pratiques qui rendent ces échanges robustes.
 
 ## 1. Architecture client-serveur
@@ -111,7 +113,7 @@ Standards pour déléguer l'authentification (« Se connecter avec Google / Appl
 
 - Sur mobile, utiliser le flux **Authorization Code avec PKCE**, via le navigateur système (pas une WebView intégrée).
 - **OpenID Connect** ajoute une couche d'identité (jeton d'identité, informations de profil).
-- Apple impose « Se connecter avec Apple » dans certains cas lorsque d'autres connexions sociales sont proposées.
+- Sur iOS, une application qui propose une connexion sociale (Google, Facebook…) doit aussi offrir une option de connexion équivalente qui respecte les exigences de confidentialité d'Apple (données limitées au nom et à l'e-mail, possibilité de masquer l'adresse, pas de suivi publicitaire sans consentement). « Se connecter avec Apple » remplit ces conditions, mais n'est plus la seule solution admise.
 
 ### 4.4 Autres mécanismes
 
@@ -168,3 +170,7 @@ Points délicats : les connexions persistantes sont **coupées en arrière-plan*
 - Simuler un réseau dégradé et observer le comportement de votre application.
 - Implémenter un flux d'authentification complet avec rafraîchissement de jeton sérialisé.
 - Lire la spécification d'OAuth 2.0 pour applications natives (RFC 8252) et PKCE (RFC 7636).
+
+## 9. Dans React Native
+
+La couche de service, TanStack Query et la gestion des erreurs réseau sont traitées dans la **partie 2, étape 4** (`partie2-04-etat-et-donnees.md`). L'implémentation de la connexion (OAuth avec PKCE, rafraîchissement du jeton) se trouve dans l'**étape 3** (`partie2-03-navigation.md`), et les notifications push dans l'**étape 5** (`partie2-05-fonctionnalites-natives.md`).

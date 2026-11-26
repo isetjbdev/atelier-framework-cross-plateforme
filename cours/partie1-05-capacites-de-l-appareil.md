@@ -1,5 +1,7 @@
 # Chapitre 5 : Capacités de l'appareil
 
+> *Dernière mise à jour : novembre 2026.*
+
 Ce qui distingue une application mobile d'un site web, c'est sa proximité avec le matériel : caméra, localisation, capteurs, biométrie, stockage, connectivité sans fil. Ce chapitre présente ces capacités, le modèle de permissions qui les encadre, et les bonnes pratiques pour les utiliser sans trahir la confiance de l'utilisateur.
 
 ## 1. Le modèle de permissions
@@ -144,3 +146,7 @@ Chaque capacité exposée est aussi un **risque** pour la confiance des utilisat
 - Concevoir un parcours de demande de permission avec écran d'explication et gestion du refus définitif.
 - Comparer la consommation de batterie entre un suivi GPS continu et la détection de changements significatifs.
 - Lire les politiques des stores sur l'accès en arrière-plan à la localisation et sur les étiquettes de confidentialité.
+
+## 12. Dans React Native
+
+Les permissions, les modules Expo (caméra, localisation, notifications, biométrie…), les development builds et l'écriture de modules natifs sont détaillés dans la **partie 2, étape 5** (`partie2-05-fonctionnalites-natives.md`).

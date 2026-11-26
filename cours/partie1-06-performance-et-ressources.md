@@ -1,5 +1,7 @@
 # Chapitre 6 : Performance et ressources
 
+> *Dernière mise à jour : novembre 2026.*
+
 Sur mobile, les ressources sont comptées : processeur limité, mémoire partagée avec des dizaines d'autres applications, batterie finie, réseau capricieux. Une application lente ou gourmande est désinstallée. Ce chapitre présente les notions de performance à maîtriser, les outils pour la mesurer et les pratiques pour l'améliorer.
 
 ## 1. Pourquoi la performance est un enjeu produit
@@ -171,3 +173,7 @@ Démarche conseillée :
 - Profiler une liste de 1 000 éléments avec et sans virtualisation, et comparer images par seconde et mémoire.
 - Provoquer volontairement une fuite (minuteur non annulé) et la repérer avec le profileur.
 - Fixer des budgets de taille et de démarrage pour votre application et les vérifier à chaque build.
+
+## 11. Dans React Native
+
+Les causes de lenteur propres à React Native (fil JavaScript, rendus inutiles, listes, images) et leurs remèdes sont traités dans la **partie 2, étape 7** (`partie2-07-qualite-et-performance.md`). Les animations exécutées sur le fil UI sont présentées dans l'**étape 6** (`partie2-06-animations-et-interactions.md`).

@@ -1,5 +1,7 @@
 # Chapitre 7 : Sécurité et confidentialité
 
+> *Dernière mise à jour : novembre 2026.*
+
 Une application mobile s'exécute sur un appareil que le développeur ne contrôle pas : il peut être perdu, volé, rooté ou jailbreaké, infecté, et le binaire distribué peut être décompilé par n'importe qui. La sécurité mobile part donc d'un postulat : **le client est un environnement hostile**. Ce chapitre présente les menaces, les protections techniques et le cadre réglementaire.
 
 ## 1. Modéliser les menaces
@@ -164,3 +166,7 @@ Les **données de santé, biométriques, de localisation précise, financières,
 - Parcourir la liste de contrôle **OWASP MASVS** et évaluer une application sur deux ou trois critères.
 - Décompiler votre propre application de test pour constater ce qu'un attaquant peut y lire.
 - Rédiger le registre des données collectées par votre application et vérifier la cohérence avec les étiquettes de confidentialité des stores.
+
+## 10. Dans React Native
+
+La traduction de ces principes en React Native (contenu lisible du bundle, `expo-secure-store`, épinglage de certificat, attestation d'intégrité, WebViews) est présentée dans la **partie 2, étape 7** (`partie2-07-qualite-et-performance.md`). La gestion des secrets de build et des identifiants de signature figure dans l'**étape 8** (`partie2-08-build-deploiement-maintenance.md`).
